@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Padel</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <style>
+        header{
+            background-color: rgb(22, 22, 186);
+            text-align: center;
+            color: azure;
+            height: auto;
+            width: auto;
+            line-height: 50px;
+        }
+
+        .contenedor{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            flex-direction: row;
+            margin-top: 20px;
+            flex-direction: column;
+        }
+        
+        #galeria{
+            display: none;
+            margin-top: 20px;
+            flex-direction: row;
+            gap: 10px;
+            margin-bottom: 20px;
+            justify-content: center;
+        }
+
+        #galeria img{
+            width: 200px;
+            height: auto;
+        }
+        .img{
+            align-items: center;
+            margin-top: 20px;
+            width: 100px;
+            height: 100px;
+
+        }
+
+        .cuerpo{
+            font-family: cursive;
+            font-size: medium;
+            text-align: justify;
+            margin: auto;
+        }
+
+        @media (min-widt:1024px){
+            body{
+                background-color: #2a4d9399
+            };
+        }
+
+        h1{
+            text-align: center;
+            font-family: Helvetica;
+        }
+
+        .button{
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+
+        }
+    
+    </style>
+</head>
+<body>
+
+    <div class="container-xl p-0">
+
+            <div>
+                <header id="titulo" class=>
+                    <h1 class="display-5 fw-bold mb-1">PADEL NEWS</h1>
+                    <img src="padel.png" alt="raquetas-padel" class="img">
+
+                </header>
+
+                <main id="texto-principal">
+                    <div class="p-3 mb-2 bg-body-secondary">
+                        <h1>LA HISTORIA DEL PADEL</h1>
+                    </div>
+                    <div class="p-3 mb-2 bg-success-subtle text-success-emphasis">
+                        <h1 class="cuerpo">El pádel nació en 1969 en Acapulco, creado por Enrique Corcuera, quien adaptó una cancha pequeña con paredes y palas sólidas en lugar de raquetas.En los años 70, el príncipe Alfonso de Hohenlohe lo llevó a España, donde creció rápidamente y se expandió a Europa y Argentina. En los 90 se profesionalizó con federaciones y torneos.En México, pese a ser su cuna, el deporte tardó en despegar: al inicio fue exclusivo de clubes privados y apenas en los 2010 comenzó a masificarse gracias a academias, torneos y nuevas canchas accesibles.Hoy, en la década de 2020, vive un boom histórico en México, con miles de jugadores, infraestructura creciente y torneos internacionales.</h1>
+                    </div>
+
+                </main>
+
+                <div class="contenedor">
+                    <div id="galeria">
+                        <img src="Picture1.png" alt="padel-1">
+                        <img src="Picture2.jpg" alt="padel-2">
+                        <img src="Picture3.jpg" alt="padel-3">
+                    </div>
+                    <button id="mostrar-fotos" type="button"  class="button" >Mostar Imagenes</button>
+                </div>
+
+            </div>
+
+    </div> <!--div del conteiner-->
+</body>
+<script>
+    const button = document.getElementById('mostrar-fotos');
+    const galeria = document.getElementById('galeria');
+    button.addEventListener('click', ()=>{
+        if (galeria.style.display==='none'){
+            galeria.style.display='flex' ;
+        } else {
+            galeria.style.display = 'none';
+        }
+    }) 
+</script>
+</html>
